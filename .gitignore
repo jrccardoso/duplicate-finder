@@ -9,9 +9,11 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Output do próprio script
+# Output das ferramentas
 relatorio_duplicados_*.xlsx
+relatorio_pequenos_*.xlsx
 Quarentena_Duplicados/
+Quarentena_Pequenos/
 
 # IDE / SO
 .vscode/
